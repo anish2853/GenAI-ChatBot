@@ -1,0 +1,9 @@
+streamlit
+pandas
+sqlalchemy
+mysql-connector-python
+python-dotenv
+requests
+sqlparse
+fastapi
+uvicorn

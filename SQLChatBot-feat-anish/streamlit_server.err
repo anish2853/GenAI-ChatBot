@@ -1,0 +1,16 @@
+2026-05-20 11:54:35.437 Script compilation error
+Traceback (most recent call last):
+  File "C:\Users\anish\AppData\Local\Programs\Python\Python312\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 591, in _run_script
+    code = self._script_cache.get_bytecode(script_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anish\AppData\Local\Programs\Python\Python312\Lib\site-packages\streamlit\runtime\scriptrunner\script_cache.py", line 68, in get_bytecode
+    with open_python_file(script_path) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anish\AppData\Local\Programs\Python\Python312\Lib\site-packages\streamlit\source_util.py", line 54, in open_python_file
+    return tokenize.open(filename)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anish\AppData\Local\Programs\Python\Python312\Lib\tokenize.py", line 457, in open
+    buffer = _builtin_open(filename, 'rb')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\anish\\Downloads\\SQLChatBot-feat-anish (1)\\SQLChatBot-feat-anish\\streamlit_app.py'
+2026-05-20 11:54:35.511 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
